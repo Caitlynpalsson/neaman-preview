@@ -7,7 +7,7 @@
   <title>Neaman Plastic Surgery &amp; Medi Spa | Homepage Concept by Edit Haus</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #0D0F13;
@@ -427,6 +427,72 @@
       .m-br { display: none; }
     @media (max-width: 767px) { .m-br { display: inline; } }
 
+
+    /* brand restyle v2: Neaman Plastic Surgery & Medi Spa (charcoal header, slate teal, condensed gothic caps) */
+    :root {
+      --bg: #FFFFFF;
+      --paper: #FFFFFF;
+      --soft: #F1F5F5;
+      --ink: #333333;
+      --muted: #5E6668;
+      --line: #DCE4E5;
+      --brand: #7499A1;
+      --accent: #577981;
+      --strip-bg: #333333;
+      --strip-ink: #FFFFFF;
+      --strip-muted: #CFD8DA;
+      --accent-on-dark: #9DBCC3;
+      --r: 2px;
+    }
+    body { background: #FFFFFF; color: #414141; font-family: 'Open Sans', Arial, sans-serif; font-weight: 400; }
+    h1, h2, h3, .serif { font-family: 'Barlow Condensed', 'Arial Narrow', Arial, sans-serif; font-weight: 500; text-transform: uppercase; letter-spacing: 0.05em; }
+    .preview-bar { background: #EFEFEF; color: #414141; }
+    .preview-bar span { color: #5E6668; }
+    .preview-bar a { color: #4F727A; border-bottom-color: rgba(79,114,122,0.4); }
+    header.site-nav { background: #333333; border-bottom: 0; }
+    .nav-inner { height: 78px; }
+    .brand-mark { display: inline-flex; align-items: center; flex: 0 0 auto; }
+    .brand-mark img { display: block; height: 50px; width: auto; }
+    .nav-links { color: #FFFFFF; text-transform: uppercase; letter-spacing: 0.14em; font-size: 12px; font-weight: 400; }
+    .nav-links a:hover { color: #9DBCC3; }
+    .btn { border-radius: 0; text-transform: uppercase; letter-spacing: 0.18em; font-weight: 500; font-size: 12.5px; font-family: 'Barlow Condensed', 'Arial Narrow', Arial, sans-serif; font-size: 15px; }
+    .btn-primary { background: #7499A1; color: #FFFFFF; }
+    .btn-primary:hover { background: #577981; color: #FFFFFF; }
+    .btn-outline { background: transparent; border-color: #7499A1; color: #4F727A; }
+    .btn-outline:hover { background: #F1F5F5; border-color: #577981; }
+    .hero { padding: 60px 0 48px; background: #FFFFFF; }
+    .hero h1 { font-weight: 500; letter-spacing: 0.04em; font-size: clamp(44px, 5.2vw, 70px); line-height: 1.0; color: #333333; }
+    .eyebrow { color: #577981; letter-spacing: 0.26em; font-weight: 600; }
+    .hero-media { background: #F1F5F5; border-color: #DCE4E5; box-shadow: none; border-radius: 2px; }
+    .hero-frame { border-radius: 1px; }
+    .team-strip { background: #F1F5F5; border-color: #DCE4E5; }
+    .team-strip-head h2 { font-size: 32px; }
+    .bubble-ring { background: #FFFFFF; border-color: #7499A1; }
+    .stats-band { background: #333333; color: #FFFFFF; border: 0; }
+    .stat-num { color: #9DBCC3; font-family: 'Barlow Condensed', 'Arial Narrow', Arial, sans-serif; text-transform: uppercase; letter-spacing: 0.04em; font-size: 42px; }
+    .stat-label { color: #CFD8DA; text-transform: uppercase; letter-spacing: 0.12em; font-size: 11.5px; }
+    .section-head h2 { font-size: clamp(36px, 4vw, 50px); }
+    .svc-card { background: #FFFFFF; border-radius: 2px; border-top: 3px solid #7499A1; }
+    .svc-card h3 { font-size: 25px; letter-spacing: 0.06em; }
+    .why-wrap { background: #F1F5F5; border-color: #DCE4E5; }
+    .why-grid h2 { font-size: clamp(36px, 3.8vw, 48px); }
+    .why-list li { background: #FFFFFF; border-color: #DCE4E5; border-radius: 2px; }
+    .loc-card { border-radius: 2px; background: #F1F5F5; }
+    .loc-tag { color: #577981; }
+    .cta-box { background: #333333; border: 0; border-radius: 2px; }
+    .cta-box h2 { color: #FFFFFF; }
+    .cta-box p { color: #CFD8DA; }
+    .cta-box .btn-light { background: #7499A1; color: #FFFFFF; }
+    .cta-box .btn-light:hover { background: #9DBCC3; color: #222222; }
+    .cta-box .btn-ghost { border-color: rgba(255,255,255,0.45); color: #FFFFFF; }
+    footer { background: #333333; border-top: 0; color: #CFD8DA; }
+    footer a { color: #FFFFFF; }
+    @media (max-width: 767px) {
+      .nav-inner { height: auto; }
+      .brand-mark img { height: 38px; }
+      header.site-nav .nav-inner { padding: 10px 0; min-height: 58px; }
+      .hero h1 { font-size: 44px; }
+    }
   </style>
 </head>
 <body>
@@ -437,7 +503,7 @@
 
   <header class="site-nav">
     <div class="container nav-inner">
-      <a href="#" class="brand-mark">Neaman Plastic Surgery <br class="m-br"/>&amp; Medi Spa</a>
+      <a href="#" class="brand-mark"><img src="assets/logo.png" alt="Neaman Plastic Surgery &amp; Medi Spa" width="500" height="109" /></a>
       <nav class="nav-links">
         <a href="#team">Our Doctors &amp; Team</a>
         <a href="#treatments">Treatments</a>

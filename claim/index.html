@@ -7,7 +7,7 @@
   <title>Claim Your New Website | Neaman Plastic Surgery &amp; Medi Spa x Edit Haus</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #0D0F13;
@@ -112,6 +112,23 @@
       .care { padding: 20px 18px; }
     }
   
+
+    /* brand restyle v2 */
+    :root { --bg:#FFFFFF; --paper:#F1F5F5; --soft:#F1F5F5; --ink:#333333; --muted:#5E6668; --line:#DCE4E5; --brand:#577981; --accent:#577981; --strip-bg:#333333; --strip-ink:#FFFFFF; --strip-muted:#CFD8DA; --accent-on-dark:#9DBCC3; --r:2px; }
+    body { background:#FFFFFF; color:#414141; font-family:'Open Sans', Arial, sans-serif; }
+    h1,h2,h3 { font-family:'Barlow Condensed', 'Arial Narrow', Arial, sans-serif; font-weight:500; text-transform:uppercase; letter-spacing:.05em; }
+    .top-nav { background:#333333; border-bottom:0; color:#FFFFFF; }
+    .top-nav .brand { font-family:'Barlow Condensed', 'Arial Narrow', Arial, sans-serif; text-transform:uppercase; letter-spacing:.12em; color:#FFFFFF; }
+    .top-nav .back { color:#CFD8DA; }
+    .top-nav .back:hover { color:#FFFFFF; }
+    .btn { border-radius:0; text-transform:uppercase; letter-spacing:.16em; font-family:'Barlow Condensed', 'Arial Narrow', Arial, sans-serif; font-size:16px; }
+    .price .btn.eh-book { background:#7499A1; color:#FFFFFF; border-color:#7499A1; }
+    .price .btn.eh-book:hover { background:#9DBCC3; border-color:#9DBCC3; color:#222222; }
+    .q a { color:#4F727A; }
+
+    .claim-logo { display:block; height:64px; width:auto; margin:0 auto 22px; }
+    .claim-logo.on-dark { background:#333333; padding:10px 16px; height:70px; box-sizing:content-box; }
+    @media (max-width: 767px) { .claim-logo { height:52px; margin-bottom:18px; } .claim-logo.on-dark { height:54px; } }
   </style>
 </head>
 <body>
@@ -122,6 +139,7 @@
 
   <main class="claim-wrap">
     <section class="claim-hero">
+      <img class="claim-logo on-dark" src="../assets/logo.png" alt="Neaman Plastic Surgery &amp; Medi Spa" />
       <div class="eyebrow">CUSTOM WEBSITE FOR NEAMAN PLASTIC SURGERY &AMP; MEDI SPA</div>
       <h1>Make this website yours.</h1>
       <p>We designed this custom homepage concept specifically for Neaman Plastic Surgery &amp; Medi Spa in Salem, Oregon. Ready to customize, connect your booking system, and launch on your domain.</p>
