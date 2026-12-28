@@ -71,11 +71,14 @@
     }
     .hero-bg {
       position: absolute;
-      inset: 0;
+      top: 76px;
+      left: 0;
+      right: 0;
+      bottom: 0;
       width: 100%;
-      height: 100%;
+      height: calc(100% - 76px);
       object-fit: cover;
-      object-position: 62% 18%;
+      object-position: 62% 8%;
     }
     .hero-scrim {
       position: absolute;
@@ -415,7 +418,7 @@
     @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
 
     @media (max-width: 960px) {
-      .eh-bar { padding: 7px 14px; font-size: 10.5px; gap: 5px 12px; flex-wrap: wrap; text-align: center; line-height: 1.35; }
+      .eh-bar { padding: 5px 10px; font-size: 9.5px; letter-spacing: 0.02em; gap: 2px 10px; flex-wrap: wrap; text-align: center; line-height: 1.25; }
       .site-nav { padding: 16px 20px; }
       .site-nav img { height: 32px; }
       .nav-links { display: none; }
@@ -431,7 +434,7 @@
         white-space: nowrap;
       }
       .hero-wrap { min-height: 620px; }
-      .hero-bg { object-position: 52% 14%; }
+      .hero-bg { top: 0; height: 100%; object-position: center 14%; }
       .hero-scrim {
         background: linear-gradient(
           180deg,
@@ -481,7 +484,10 @@
   </div>
 
   <div class="hero-wrap">
-    <img class="hero-bg" src="assets/hero-surgeons.jpg" alt="Dr. Keith Neaman and Dr. Dustin Christiansen" />
+    <picture>
+      <source media="(max-width: 960px)" srcset="assets/hero.jpg" />
+      <img class="hero-bg" src="assets/hero-surgeons.jpg" alt="Dr. Keith Neaman and Dr. Dustin Christiansen" />
+    </picture>
     <div class="hero-scrim"></div>
     <nav class="site-nav">
       <a href="#" aria-label="Neaman Plastic Surgery & Medi Spa">
